@@ -29,6 +29,9 @@ jobs:
         env:
           TINA_CLIENT_ID: ${{ secrets.TINA_CLIENT_ID }}
           TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
+          # tinacms build OOM'd at Node's ~2GB default heap during
+          # "Checking indexing process in TinaCloud" (2026-12-31). Runner has 7GB.
+          NODE_OPTIONS: --max-old-space-size=6144
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
