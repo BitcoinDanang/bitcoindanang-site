@@ -2,7 +2,9 @@
   "nav": {
     "home": "Trang chủ",
     "events": "Sự kiện",
-    "bitcoin": "Bitcoin là gì?"
+    "bitcoin": "Bitcoin là gì?",
+    "join": "Tham gia",
+    "bitcoin_short": "Bitcoin"
   },
   "footer": {
     "copyright": "Bitcoin Đà Nẵng - Cộng đồng Bitcoin tại Đà Nẵng",
@@ -115,7 +117,10 @@
     "xmas_2026_excerpt": "Buổi gặp tháng 12 là tiệc Giáng Sinh tại Westwood - nơi tất cả bắt đầu, với thực đơn set sáu món riêng, cùng phiên chợ Giáng Sinh bên cạnh. Chủ Nhật từ 17:00. Đăng ký trước 27/11 kèm cọc 100k.",
     "jan_2027_title": "Khai trương Tầng 3 tại ₿itCoffee",
     "jan_2027_date": "10 tháng 1, 2027",
-    "jan_2027_excerpt": "Buổi gặp tháng 1 mừng khai trương không gian co-working Tầng 3 của ₿itCoffee, nhìn ra Công viên Suối Đá tương lai. Chủ Nhật 17:00 đến 21:00, set menu 300K. Vui lòng đăng ký qua Telegram."
+    "jan_2027_excerpt": "Buổi gặp tháng 1 mừng khai trương không gian co-working Tầng 3 của ₿itCoffee, nhìn ra Công viên Suối Đá tương lai. Chủ Nhật 17:00 đến 21:00, set menu 300K. Vui lòng đăng ký qua Telegram.",
+    "filter_all": "Tất cả",
+    "filter_meetups": "Gặp gỡ",
+    "filter_movies": "Chiếu phim"
   },
   "meetup": {
     "hero_eyebrow": "GẶP GỠ THÁNG 6 · BITCOIN ĐÀ NẴNG",

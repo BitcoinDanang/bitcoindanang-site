@@ -2,7 +2,9 @@
   "nav": {
     "home": "Home",
     "events": "Events",
-    "bitcoin": "What is Bitcoin?"
+    "bitcoin": "What is Bitcoin?",
+    "join": "Join us",
+    "bitcoin_short": "Bitcoin"
   },
   "footer": {
     "copyright": "Bitcoin Da Nang - Bitcoin community in Đà Nẵng",
@@ -115,7 +117,10 @@
     "xmas_2026_excerpt": "Our December meetup is a Christmas dinner at Westwood, where it all began, with a custom six-course set menu - plus a pop-up Christmas market next door. Sunday from 5:00 PM. RSVP by 27 November with a 100k deposit.",
     "jan_2027_title": "Level 3 Grand Opening at ₿itCoffee",
     "jan_2027_date": "10 January 2027",
-    "jan_2027_excerpt": "Our January meetup celebrates the grand opening of ₿itCoffee's new third-floor co-working space, overlooking the future Suối Đá Park. Sunday 5 to 9 PM, 300K set menu. Please register on Telegram."
+    "jan_2027_excerpt": "Our January meetup celebrates the grand opening of ₿itCoffee's new third-floor co-working space, overlooking the future Suối Đá Park. Sunday 5 to 9 PM, 300K set menu. Please register on Telegram.",
+    "filter_all": "All",
+    "filter_meetups": "Meetups",
+    "filter_movies": "Movie nights"
   },
   "meetup": {
     "hero_eyebrow": "JUNE MEETUP · BITCOIN DA NANG",

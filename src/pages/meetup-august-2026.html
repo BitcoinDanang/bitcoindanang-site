@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#FAF7F0" />
   <meta name="author" content="Xeniteian" />
   <title>Gặp gỡ Bitcoin Đà Nẵng - 1 tháng 8, 2026 tại The West Bar</title>
@@ -71,14 +71,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="icon" type="image/png" href="/images/logo.png" />
-
-  <link rel="stylesheet" href="/styles/tokens.css?v=9c1b2a01" />
-  <link rel="stylesheet" href="/styles/base.css?v=8b6d1f22" />
-  <link rel="stylesheet" href="/styles/components.css?v=a17e4c33" />
-  <link rel="stylesheet" href="/styles/pages.css?v=f6a11d20" />
+  <link rel="stylesheet" href="/styles/site.css?v=e85ca958" />
 
   <!-- Google Analytics 4 (cookieless, DNT-respecting, per-domain) -->
   <script>
@@ -97,28 +93,24 @@
 <body class="theme-light meetup-page">
 
   <!-- NAV -->
-  <nav class="nav" aria-label="Primary">
-    <div class="nav__inner">
-      <a href="/" class="nav__logo">
-        <img src="/images/logo.png" alt="Bitcoin Đà Nẵng" onerror="this.style.display='none'" />
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a href="/" class="brand">
+        <img src="/images/logo.png" alt="" width="36" height="36" onerror="this.style.display='none'" />
         <span>Bitcoin Đà Nẵng</span>
       </a>
-      <button class="nav__toggle" type="button" data-nav-toggle aria-label="Menu">
-        <i data-lucide="menu" aria-hidden="true"></i>
-      </button>
-      <ul class="nav__links">
-        <li><a href="/" data-i18n="nav.home">Trang chủ</a></li>
-        <li><a href="/events" data-i18n="nav.events">Sự kiện</a></li>
-        <li><a href="/bitcoin" data-i18n="nav.bitcoin">Bitcoin là gì?</a></li>
-        <li>
-          <div class="lang-switcher" role="group" aria-label="Language">
-            <button type="button" data-lang-btn="vi"><span class="flag flag--vn" aria-hidden="true"></span>VI</button>
-            <button type="button" data-lang-btn="en"><span class="flag flag--en" aria-hidden="true"></span>EN</button>
-          </div>
-        </li>
-      </ul>
+      <nav class="topnav" aria-label="Primary">
+        <a href="/" data-i18n="nav.home">Trang chủ</a>
+        <a href="/events" aria-current="page" data-i18n="nav.events">Sự kiện</a>
+        <a href="/bitcoin" data-i18n="nav.bitcoin">Bitcoin là gì?</a>
+      </nav>
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="vi">VI</button>
+        <button type="button" data-lang-btn="en">EN</button>
+      </div>
+      <a class="topbar__join" href="/#connect" data-i18n="nav.join">Tham gia</a>
     </div>
-  </nav>
+  </header>
 
   <!-- HERO -->
   <header class="pizza-hero">
@@ -129,16 +121,7 @@
         <hr class="pizza-hero__date-rule" aria-hidden="true" />
         <p class="pizza-hero__date" data-i18n="meetup_aug.hero_date">Thứ Bảy, 1 tháng 8, 2026 · từ 16:00</p>
         <p class="pizza-hero__sub" data-i18n="meetup_aug.hero_subtitle">Sân thượng khách sạn Fivitel Đà Nẵng · đồ uống và bữa tối</p>
-        <div class="pizza-hero__ctas">
-          <a class="btn-primary" href="https://www.google.com/maps/search/?api=1&query=The+West+Bar+Fivitel+Danang+388+Tran+Hung+Dao" target="_blank" rel="noopener" data-i18n="meetup_aug.hero_cta_primary">Chỉ đường</a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- INVITATION -->
-  <section class="section section--muted">
-    <div class="container">
+        <div class="event-intro">
       <div class="section-head">
         <span class="eyebrow" data-i18n="meetup_aug.invite_eyebrow">LỜI MỜI</span>
         <h2 data-i18n="meetup_aug.invite_title">Gặp gỡ tại The West Bar</h2>
@@ -156,7 +139,43 @@
         </div>
       </article>
     </div>
-  </section>
+      </div>
+      <aside class="event-aside" id="event-details">
+        <span class="event-aside__label" data-i18n="meetup_aug.details_eyebrow">CHI TIẾT SỰ KIỆN</span>
+        <ul class="facts">
+          <li>
+            <i class="facts__icon" data-lucide="calendar" aria-hidden="true"></i>
+            <div>
+              <span class="facts__label" data-i18n="meetup_aug.details_date_label">Thời gian</span>
+              <span class="facts__value" data-i18n="meetup_aug.details_date">Thứ Bảy, 1 tháng 8, 2026 · từ 16:00</span>
+            </div>
+          </li>
+          <li>
+            <i class="facts__icon" data-lucide="map-pin" aria-hidden="true"></i>
+            <div>
+              <span class="facts__label" data-i18n="meetup_aug.details_loc_label">Địa điểm</span>
+              <span class="facts__value">
+                <a href="https://www.google.com/maps/search/?api=1&query=The+West+Bar+Fivitel+Danang+388+Tran+Hung+Dao" target="_blank" rel="noopener" data-i18n="meetup_aug.details_loc">The West Bar, 388 Trần Hưng Đạo, An Hải, Đà Nẵng</a>
+              </span>
+            </div>
+          </li>
+          <li>
+            <i class="facts__icon" data-lucide="users" aria-hidden="true"></i>
+            <div>
+              <span class="facts__label" data-i18n="meetup_aug.details_style_label">Phong cách</span>
+              <span class="facts__value" data-i18n="meetup_aug.details_style">Thoải mái, thân thiện · đồ uống và bữa tối · người mới được chào đón</span>
+            </div>
+          </li>
+        </ul>
+        <div class="pizza-hero__ctas">
+          <a class="btn-primary" href="https://www.google.com/maps/search/?api=1&query=The+West+Bar+Fivitel+Danang+388+Tran+Hung+Dao" target="_blank" rel="noopener" data-i18n="meetup_aug.hero_cta_primary">Chỉ đường</a>
+        </div>
+      </aside>
+    
+    </div>
+  </header>
+
+  
 
   <!-- WORKSHOP -->
   <section class="section">
@@ -200,41 +219,7 @@
     </div>
   </section>
 
-  <!-- EVENT DETAILS -->
-  <section id="event-details" class="section">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow" data-i18n="meetup_aug.details_eyebrow">CHI TIẾT SỰ KIỆN</span>
-      </div>
-      <aside class="card" style="max-width: 56rem; margin: 0 auto;">
-        <ul class="facts">
-          <li>
-            <i class="facts__icon" data-lucide="calendar" aria-hidden="true"></i>
-            <div>
-              <span class="facts__label" data-i18n="meetup_aug.details_date_label">Thời gian</span>
-              <span class="facts__value" data-i18n="meetup_aug.details_date">Thứ Bảy, 1 tháng 8, 2026 · từ 16:00</span>
-            </div>
-          </li>
-          <li>
-            <i class="facts__icon" data-lucide="map-pin" aria-hidden="true"></i>
-            <div>
-              <span class="facts__label" data-i18n="meetup_aug.details_loc_label">Địa điểm</span>
-              <span class="facts__value">
-                <a href="https://www.google.com/maps/search/?api=1&query=The+West+Bar+Fivitel+Danang+388+Tran+Hung+Dao" target="_blank" rel="noopener" data-i18n="meetup_aug.details_loc">The West Bar, 388 Trần Hưng Đạo, An Hải, Đà Nẵng</a>
-              </span>
-            </div>
-          </li>
-          <li>
-            <i class="facts__icon" data-lucide="users" aria-hidden="true"></i>
-            <div>
-              <span class="facts__label" data-i18n="meetup_aug.details_style_label">Phong cách</span>
-              <span class="facts__value" data-i18n="meetup_aug.details_style">Thoải mái, thân thiện · đồ uống và bữa tối · người mới được chào đón</span>
-            </div>
-          </li>
-        </ul>
-      </aside>
-    </div>
-  </section>
+  <!-- EVENT DETAILS: now in the hero sidebar (#event-details) -->
 
   <!-- FOOTER -->
   <footer class="footer">
@@ -256,6 +241,15 @@
       <p class="footer__small">Created by <a href="https://njump.me/npub1xentean545cu7xq53s9dsnuj53tpk2xgz60cehjxkksf8vk0mjyqeyzshf" target="_blank" rel="noopener">Xeniteian</a></p>
     </div>
   </footer>
+
+  <!-- MOBILE TAB BAR -->
+  <nav class="tabbar" aria-label="Mobile">
+    <a href="/"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i18n="nav.home">Trang chủ</span></a>
+    <a href="/events" aria-current="page"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i18n="nav.events">Sự kiện</span></a>
+    <a href="/bitcoin"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M10 7.5v9M10 7.5h3.2a2.2 2.2 0 0 1 0 4.4H10h3.7a2.3 2.3 0 0 1 0 4.6H10M11.5 6v1.5M11.5 16.5V18"/></svg><span data-i18n="nav.bitcoin_short">Bitcoin</span></a>
+    <a href="/#connect"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4L3 11l7 3 3 7z"/><path d="M10 14l5-5"/></svg><span data-i18n="nav.join">Tham gia</span></a>
+  </nav>
+
 
   <script src="/scripts/i18n.js?v=4b2e8d10"></script>
 
