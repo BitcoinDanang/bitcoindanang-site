@@ -475,14 +475,21 @@ body:not(.meetup-page) .pizza-hero { padding-bottom: var(--sec); }
 .facts li > div { min-width: 0; display: flex; flex-direction: column; }
 .facts__label { font-size: 13px; font-weight: 600; color: var(--muted); }
 .facts__value { color: var(--ink); font-size: 15px; overflow-wrap: anywhere; }
+.facts__price { display: block; font-weight: 700; font-size: 16px; color: var(--ink); margin-bottom: 4px; }
+.facts__list { list-style: disc; margin: 0; padding-left: 1.15em; display: grid; gap: 2px; }
+.facts__list li { padding: 0; border: 0; display: list-item; }
+.facts__list li::marker { color: var(--amber); }
 
 .story { max-width: 760px; }
 .story p { color: var(--body); font-size: 17px; }
 .story p:first-child { color: var(--ink); }
-.meetup-page .section > .container > .section-head,
+/* Below the hero, body text, cards and galleries share one full container
+   width so paragraphs line up with the images under them. Headings stay
+   at a readable 760px. */
+.meetup-page .section > .container > .section-head { max-width: 760px !important; margin-left: 0 !important; margin-right: 0 !important; }
 .meetup-page .section > .container > .story,
-.meetup-page .section > .container > .card { max-width: 760px !important; margin-left: 0 !important; margin-right: 0 !important; }
-.meetup-page .section > .container > .xmas-gallery { margin-left: 0 !important; margin-right: 0 !important; }
+.meetup-page .section > .container > .card,
+.meetup-page .section > .container > .xmas-gallery { max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; }
 
 .meetup-telegram {
   margin-top: 18px; padding: 14px 16px;
